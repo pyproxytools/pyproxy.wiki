@@ -10,10 +10,16 @@ You can launch the proxy directly and configure it with the following arguments:
 | `--access-log` | | Path to the access log file | `logs/access.log` |
 | `--block-log` | | Path to the block log file | `logs/block.log` |
 | `--html-403` | | Path to the custom 403 Forbidden HTML page | `assets/403.html` |
-| `--no-filter` | | Disable URL and domain filtering | `False` |
+| `--filter-mode` | | Disable URL and domain filtering | `False` |
+| `--no-filter` | | Filter list mode (local or http) | `local` |
+| `--blocked-sites` | | Path to the text file containing the list of sites to block | `config/blocked_sites.txt` |
+| `--blocked-url` | | Path to the text file containing the list of URLs to block | `config/blocked_url.txt` |
 | `--no-logging-access` | | Disable access logging | `False` |
 | `--no-logging-block` | | Disable block logging | `False` |
 | `--ssl-inspect` | | Enable SSL inspection | `False` |
+| `--inspect-ca-cert` | | Path to the CA certificate | `certs/ca/cert.pem` |
+| `--inspect-ca-key` | | Path to the CA key | `certs/ca/key.pem` |
+| `--inspect-certs-folder` | | Path to the generated certificates folder | `certs/` |
 
 ## Example
 ### With source
