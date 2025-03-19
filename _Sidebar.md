@@ -8,7 +8,7 @@
 1. [[Environment variables|environment-variables]]
 1. [[CA certificates|CA-certificates]]
 
-### Features
+## Features
 1. [[Logging access|Logging-access]]
 1. [[Filtering requests|Filtering-requests]]
 1. [[SSL Inspection|SSL-Inspection]]
