@@ -1,0 +1,27 @@
+An example configuration file is provided `./config.ini.example`. 
+You can copy it and call it `config.ini`. By default, the program will read the `config.ini` file located at the root of the project. The path can be changed with the `-f` argument.
+
+## Example of a configuration file
+
+```
+[Server]
+host = 0.0.0.0
+port = 8080
+
+[Logging]
+debug = false
+access_log = ./logs/access.log
+block_log = ./logs/block.log
+no_logging_access = false
+no_logging_block = false
+
+[Files]
+html_403 = assets/403.html
+
+[Filtering]
+no_filter = false
+
+[Security]
+ssl_inspect = false
+
+```
