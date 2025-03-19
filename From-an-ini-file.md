@@ -25,3 +25,6 @@ no_filter = false
 ssl_inspect = false
 
 ```
+
+## With Docker image
+If you want to use the configuration file with the Docker image. You must put it in the container at the following path: `/app/config.ini` by default
