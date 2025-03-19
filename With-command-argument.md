@@ -21,4 +21,4 @@ python3 pyproxy.py --ssl-inspect
 ```
 Note : for SSL inspection, you must configure a certificate authority to generate SSL certificates.
 
-You can configure the proxy using a configuration file instead of arguments [[|From-an-ini-file]]
+You can configure the proxy using a configuration file instead of arguments (From an ini file)[From-an-ini-file].
