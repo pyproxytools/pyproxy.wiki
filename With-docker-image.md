@@ -20,5 +20,5 @@ docker run -d ghcr.io/6c656c65/pyproxy:1.2.0
 After fetching the sources, you can configure the proxy
 1. [[From an .ini file|From-an-ini-file]]
 1. [[With command argument|With-command-argument]]
-1. [[Environment variables|environment-variables]
+1. [[Environment variables|environment-variables]]
 1. [[CA certificates|CA-certificates]]
