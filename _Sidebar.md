@@ -4,7 +4,7 @@
 
 ## Configuration
 1. [[From an .ini file|From-an-ini-file]]
-1. [[With command argument|With-command-argument
+1. [[With command argument|With-command-argument]]
 1. [[Environment variables|environment-variables]]
 1. [[CA certificates|CA-certificates]]
 
