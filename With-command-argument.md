@@ -14,6 +14,7 @@ You can launch the proxy directly and configure it with the following arguments:
 | `--no-filter` | | Filter list mode (local or http) | `local` |
 | `--blocked-sites` | | Path to the text file containing the list of sites to block | `config/blocked_sites.txt` |
 | `--blocked-url` | | Path to the text file containing the list of URLs to block | `config/blocked_url.txt` |
+| `--shortcuts` | | Path to the text file containing the list of shortcuts | `config/shortcuts.txt` |
 | `--no-logging-access` | | Disable access logging | `False` |
 | `--no-logging-block` | | Disable block logging | `False` |
 | `--ssl-inspect` | | Enable SSL inspection | `False` |
