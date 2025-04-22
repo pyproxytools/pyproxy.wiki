@@ -21,6 +21,7 @@ You can launch the proxy directly and configure it with the following arguments:
 | `--inspect-ca-cert` | | Path to the CA certificate | `certs/ca/cert.pem` |
 | `--inspect-ca-key` | | Path to the CA key | `certs/ca/key.pem` |
 | `--inspect-certs-folder` | | Path to the generated certificates folder | `certs/` |
+| `--cancel-inspect` | | Path to the text file containing the list of URLs without ssl inspection | `config/cancel_inspect.txt` |
 
 ## Example
 ### With source
