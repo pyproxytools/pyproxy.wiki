@@ -24,11 +24,15 @@ filter_mode = local
 blocked_sites = config/blocked_sites.txt
 blocked_url = config/blocked_url.txt
 
+[Options]
+shortcuts = config/shortcuts.txt
+
 [Security]
 ssl_inspect = false
 inspect_ca_cert = certs/ca/cert.pem
 inspect_ca_key = certs/ca/key.pem
 inspect_certs_folder = certs/
+cancel_inspect = config/cancel_inspect.txt
 ```
 
 ## With Docker image
