@@ -1,6 +1,9 @@
 An example configuration file is provided `./config.ini.example`. 
 You can copy it and call it `config.ini`. By default, the program will read the `config.ini` file located at the root of the project. The path can be changed with the `-f` argument.
 
+> [!WARNING]
+> Please note: Command line configurations take precedence over the configuration file.
+
 ## Example of a configuration file
 
 ```
