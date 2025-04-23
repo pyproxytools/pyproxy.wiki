@@ -30,14 +30,18 @@ Example of a launch with SSL inspection for HTTPS requests
 ```bash
 python3 pyproxy.py --ssl-inspect
 ```
-Note : for SSL inspection, you must configure a certificate authority to generate SSL certificates.
+> [!WARNING]
+> Please note: for SSL inspection, you must configure a certificate authority to generate SSL certificates.
+> Here is the documentation on [[SSL Inspection|SSL-Inspection]]
 
 ### With Docker image
 Example of a launch with SSL inspection for HTTPS requests
 ```bash
 docker run -d ghcr.io/6c656c65/pyproxy:latest --ssl-inspect
 ```
-Note : for SSL inspection, you must configure a certificate authority to generate SSL certificates.
+> [!WARNING]
+> Please note: for SSL inspection, you must configure a certificate authority to generate SSL certificates.
+> Here is the documentation on [[SSL Inspection|SSL-Inspection]]
 
 ## With configuration file
 You can configure the proxy using a [[configuration file|From-an-ini-file]] instead of arguments.
