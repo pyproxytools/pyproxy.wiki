@@ -12,5 +12,6 @@
 1. [[Logging access|Logging-access]]
 1. [[Filtering requests|Filtering-requests]]
 1. [[Shortcuts|Shortcuts]]
+1. [[Custom headers|Custom headers]]
 1. [[SSL Inspection|SSL-Inspection]]
 1. [[Custom 403 page|Custom-403-page]]
