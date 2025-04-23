@@ -15,6 +15,7 @@ You can launch the proxy directly and configure it with the following arguments:
 | `--blocked-sites` | | Path to the text file containing the list of sites to block | `config/blocked_sites.txt` |
 | `--blocked-url` | | Path to the text file containing the list of URLs to block | `config/blocked_url.txt` |
 | `--shortcuts` | | Path to the text file containing the list of shortcuts | `config/shortcuts.txt` |
+| `--custom-header` | | Path to the json file containing the list of custom headers | `config/custom_header.json` |
 | `--no-logging-access` | | Disable access logging | `False` |
 | `--no-logging-block` | | Disable block logging | `False` |
 | `--ssl-inspect` | | Enable SSL inspection | `False` |
