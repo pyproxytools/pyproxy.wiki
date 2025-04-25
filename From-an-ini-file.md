@@ -40,6 +40,7 @@ cancel_inspect = config/cancel_inspect.txt
 
 [Monitoring]
 flask_port = 5000
+flask_pass = password
 ```
 
 ## With Docker image
