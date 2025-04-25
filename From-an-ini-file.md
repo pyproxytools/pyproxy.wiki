@@ -44,7 +44,7 @@ flask_pass = password
 ```
 
 > [!WARNING]
-> The `Monitoring` part is not included in the `slim` version
+> In the `slim` version, the `Monitoring`, `Custom header` and `Shortcuts` parts are not included
 
 ## With Docker image
 If you want to use the configuration file with the Docker image. You must put it in the container at the following path: `/app/config.ini` by default
