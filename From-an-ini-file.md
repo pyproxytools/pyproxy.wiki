@@ -39,7 +39,7 @@ inspect_certs_folder = certs/
 cancel_inspect = config/cancel_inspect.txt
 
 [Monitoring]
-port = 5000
+flask_port = 5000
 ```
 
 ## With Docker image
