@@ -24,6 +24,7 @@ You can launch the proxy directly and configure it with the following arguments:
 | `--inspect-certs-folder` | | Path to the generated certificates folder | `certs/` |
 | `--cancel-inspect` | | Path to the text file containing the list of URLs without ssl inspection | `config/cancel_inspect.txt` |
 | `--flask-port` | | Port to listen on for monitoring interface | `5000` |
+| `--flask-pass` | | Default password to Flask interface | `password` |
 
 ## Example
 ### With source
