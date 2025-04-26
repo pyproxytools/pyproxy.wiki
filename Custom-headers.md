@@ -14,6 +14,9 @@ Here is an example of a `json` file :
   }
 ```
 
+> [!WARNING]
+> This feature is not available in the `slim` version.
+
 ## Change the file path
 You can change the path to the files containing custom headers. Here is the associated documentation, depending on your configuration.
 1. [[From an .ini file|From-an-ini-file]]
