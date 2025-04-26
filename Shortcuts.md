@@ -3,6 +3,9 @@ A shortcut system is available to allow users to access sites more quickly. For 
 By default, the list of shortcuts is defined in `config/shortcuts.txt`.
 They must be in the key=value format, for example `gh=https://github.com`.
 
+> [!WARNING]
+> This feature is not available in the `slim` version.
+
 ## Change the file path
 You can change the path to the files containing the shortcuts. Here is the associated documentation, depending on your configuration.
 1. [[From an .ini file|From-an-ini-file]]
