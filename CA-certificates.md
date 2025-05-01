@@ -5,5 +5,6 @@ The CA key and certificate should be placed in `./certs/ca/key.pem` and in `./ce
 ## Generate a self-signed CA
 You can generate a self-signed CA with OpenSSL.
 ```bash
+mkdir -p certs/ca/
 openssl req -x509 -newkey rsa:4096 -keyout certs/ca/key.pem -out certs/ca/cert.pem -days 365 -nodes
 ```
