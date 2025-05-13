@@ -25,6 +25,8 @@ You can launch the proxy directly and configure it with the following arguments:
 | `--cancel-inspect` | | Path to the text file containing the list of URLs without ssl inspection | `config/cancel_inspect.txt` | |
 | `--flask-port` | | Port to listen on for monitoring interface | `5000` | **not included** |
 | `--flask-pass` | | Default password to Flask interface | `password` | **not included** |
+| `--proxy-host` | | Proxy IP to use after PyProxy | `127.0.0.1` | |
+| `--proxy-port` | | Proxy Port to use after PyProxy | `8081` | |
 
 ## Example
 ### With source
