@@ -25,6 +25,8 @@ Environment Variable | Description | Default Value | Slim version
 `PYPROXY_CANCEL_INSPECT` | Path to the text file containing the list of URLs without SSL inspection | `config/cancel_inspect.txt` |  
 `PYPROXY_FLASK_PORT` | Port to listen on for the monitoring interface | `5000` | **not included**
 `PYPROXY_FLASK_PASS` | Default password to Flask interface | `password` | **not included**
+`PYPROXY_PROXY_HOST` | Proxy IP to use after PyProxy | `127.0.0.1` |
+`PYPROXY_PROXY_PORT` | Proxy Port to use after PyProxy | `8081` |
 
 ## Example Usage with Docker Compose
 To configure `pyproxy` with Docker Compose and set environment variables, you can add the following to your `docker-compose.yml` file:
