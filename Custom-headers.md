@@ -18,10 +18,10 @@ Here is an example of a `json` file :
 > This feature is not available in the `slim` version.
 
 ## Change the file path
-You can change the path to the files containing custom headers. Here is the associated documentation, depending on your configuration.
+You can change the path to the files containing authorized IP addresses. Here is the associated documentation, depending on your configuration.
 1. [[From an .ini file|From-an-ini-file]]
 1. [[With command argument|With-command-argument]]
 1. [[Environment variables|environment-variables]]
 
-## Disable header customization
-The header customization system is activated when the file is present. Simply do not create the header customization file.
+## Disable IP address filtering
+The IP address filtering system is activated as soon as the file is present. Simply do not create the authorized IP file.
