@@ -16,6 +16,7 @@ Environment Variable | Description | Default Value | Slim version
 `PYPROXY_BLOCKED_URL` | Path to the text file containing the list of URLs to block | `config/blocked_url.txt` |  
 `PYPROXY_SHORTCUTS` | Path to the text file containing the list of shortcuts | `config/shortcuts.txt` | **not included**
 `PYPROXY_CUSTOM_HEADER` | Path to the json file containing the list of custom headers | `config/custom_header.json` | **not included**
+`PYPROXY_AUTHORIZED_IPS` | Path to the txt file containing the list of authorized ips | `config/authorized_ips.txt` |
 `PYPROXY_NO_LOGGING_ACCESS` | Disable access logging | `False` |  
 `PYPROXY_NO_LOGGING_BLOCK` | Disable block logging | `False` |  
 `PYPROXY_SSL_INSPECT` | Enable SSL inspection | `False` |  
