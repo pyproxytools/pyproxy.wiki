@@ -20,3 +20,4 @@
 1. [[Custom 403 page|Custom-403-page]]
 1. [[Monitoring|Monitoring]]
 1. [[Proxy chaining|Proxy chaining]]
+1. [[Authorized IPs|Authorized IPs]]
