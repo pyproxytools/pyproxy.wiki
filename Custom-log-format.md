@@ -16,6 +16,7 @@ datefmt = %d/%m/%Y %H:%M:%S
 This configuration will output logs with timestamps, log levels, and messages, colored according to the log level.
 
 You can also format logs as JSON by providing a JSON string with placeholders:
+
 `config.ini`:
 ```
 [Logging]
