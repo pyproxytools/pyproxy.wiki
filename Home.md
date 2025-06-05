@@ -21,3 +21,4 @@
 1. [[Monitoring|Monitoring]]
 1. [[Proxy chaining|Proxy chaining]]
 1. [[Authorized IPs|Authorized IPs]]
+1. [[Custom log format|Custom log format]]
