@@ -1,8 +1,8 @@
-You can customize the console log output format by configuring the console_format option in the [Logging] section of your .ini configuration file.
+You can customize the console log output format by configuring the console_format option in the [Logging] section of your `.ini` configuration file.
 
 > [!NOTE]
 > The console_format option controls how log messages appear in the console.
-> You can include fields such as %(asctime)s, %(levelname)s, and %(message)s.
+> You can include fields such as `%(asctime)s`, `%(levelname)s`, and `%(message)s`.
 > Colors will be applied automatically even if you don’t include color codes explicitly.
 > [Here is the list](https://docs.python.org/3/library/logging.html#logrecord-attributes) of possible variables to use
 
