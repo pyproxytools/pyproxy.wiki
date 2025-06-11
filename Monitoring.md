@@ -2,8 +2,9 @@ By default, the proxy provides a Flask web interface on port `5000/http` to moni
 
 All of these routes require basic authentication. The default credentials are `admin:password`
 
-Here is the [[API|API]] documentation.
-Here is a [python SDK](https://github.com/pyproxytools/pyproxy-sdk) to interact with the API.
+> [!INFO]
+> Here is the [[API|API]] documentation.
+> Here is a [python SDK](https://github.com/pyproxytools/pyproxy-sdk) to interact with the API.
 
 > [!WARNING]
 > This feature is not available in the `slim` version.
