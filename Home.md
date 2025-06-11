@@ -3,6 +3,7 @@
 
 ## Installation
 1. [[From source|From-source]]
+1. [[From package|From-package]]
 1. [[With Docker image|With-docker-image]]
 
 ## Configuration
