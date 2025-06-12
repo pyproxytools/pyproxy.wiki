@@ -5,7 +5,7 @@ The Monitoring API allows you to retrieve proxy server status, configuration, an
 All routes are secured using HTTP Basic Authentication.
 
 > [!NOTE]
-> Here is a [python SDK](https://github.com/pyproxytools/pyproxy-sdk) to interact with the API.
+> Here is a [python SDK](https://github.com/pyproxytools/pyproxy-sdk-py) to interact with the API.
 
 ---
 
