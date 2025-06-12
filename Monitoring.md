@@ -5,7 +5,7 @@ All of these routes require basic authentication. The default credentials are `a
 > [!NOTE]
 > Here is the [[API|API]] documentation.
 >
-> Here is a [python SDK](https://github.com/pyproxytools/pyproxy-sdk) to interact with the API.
+> Here is a [python SDK](https://github.com/pyproxytools/pyproxy-sdk-py) to interact with the API.
 
 > [!WARNING]
 > This feature is not available in the `slim` version.
